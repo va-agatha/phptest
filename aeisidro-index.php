@@ -82,6 +82,7 @@ $current_products=array_slice($products, $offset, $products_per_page);
             echo '        <div class="text-lg font-semibold text-indigo-600 mt-auto">';
             echo '            &#8369; ' . $formatted_price;
             echo '        </div>';
+            echo '        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 font-semibold">Add to Cart</button>';
             echo '    </div>';
             echo '</div>';
         }
